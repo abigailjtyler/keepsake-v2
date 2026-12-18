@@ -1,0 +1,851 @@
+body {
+
+    margin: 0;
+
+    background-color: black;
+
+}
+
+.archive {
+
+    position: relative;
+
+    width: 100%;
+
+    aspect-ratio: 1672 / 941;
+
+}
+
+.background {
+
+    width: 100%;
+
+    display: block;
+
+}
+/* Shared Cabinet Styling */
+
+.cabinet {
+
+    position: absolute;
+
+    height: auto;
+
+    display: block;
+
+    padding: 0;
+
+    border: none;
+
+    background: transparent;
+
+    cursor: pointer;
+
+}
+
+/* Cabinet Image */
+
+.cabinet-image {
+
+    width: 100%;
+
+    height: auto;
+
+    display: block;
+
+}
+
+/* Branding Cabinet */
+
+#branding {
+
+    left: 30.14%;
+
+    top: 12.65%;
+
+    width: 16.33%;
+
+    cursor: default;
+
+}
+#woodworking {
+
+    left: 33.4%;
+
+    top: 36%;
+
+    width: 24%;
+
+}
+/* Branding Cabinet */
+
+#branding {
+
+    left: 30.14%;
+
+    top: 12.65%;
+
+    width: 16.33%;
+
+}
+
+/* Knitting Cabinet */
+
+#knitting {
+
+    left: 6.22%;
+
+    top: 22.53%;
+
+    width: 19.08%;
+
+}
+
+/* Ceramics Cabinet */
+
+#ceramics {
+
+    left: 47.55%;
+
+    top: 2.02%;
+
+    width: 20.04%;
+
+}
+
+/* Material Exploration Cabinet */
+
+#material-exploration {
+
+    left: 60.53%;
+
+    top: 15.94%;
+
+    width: 16.81%;
+
+}
+
+/* Film and Photography Cabinet */
+
+#film-photography {
+
+    left: 1.91%;
+
+    top: 45.16%;
+
+    width: 20.81%;
+
+}
+
+/* Garment Design Cabinet */
+
+#garment-design {
+
+    left: 62.26%;
+
+    top: 41.55%;
+
+    width: 14.95%;
+
+}
+
+/* Music and Audio Cabinet */
+
+#music-audio {
+
+    left: 79.49%;
+
+    top: 44.95%;
+
+    width: 18.96%;
+
+}
+
+/* Cyanotype Cabinet */
+
+#cyanotype {
+
+    left: 22.01%;
+
+    top: 67.69%;
+
+    width: 18.72%;
+
+}
+
+/* Sculpture Cabinet */
+
+#sculpture {
+
+    left: 61.84%;
+
+    top: 66.21%;
+
+    width: 15.49%;
+
+}
+
+/* Lighting Design Cabinet */
+
+#lighting-design {
+
+    left: 44.32%;
+
+    top: 82.15%;
+
+    width: 14.89%;
+
+}
+.frosted-glass {
+
+    position: absolute;
+
+    top: 8%;
+
+    left: 5%;
+
+    width: 90%;
+
+    height: 84%;
+
+    background-color: rgba(16, 24, 66, 0.3);
+
+    backdrop-filter: blur(3px);
+
+    -webkit-backdrop-filter: blur(7px);
+
+    opacity: 0;
+    transition: opacity 250ms ease-out;
+
+    pointer-events: none;
+
+}
+#woodworking .frosted-glass {
+
+    top: 9%;
+
+    left: 1.9%;
+
+    width: 95.7%;
+
+    height: 87.5%;
+
+}
+/* Knitting Glass */
+
+#knitting .frosted-glass {
+
+    top: 13%;
+
+    left: 4%;
+
+    width: 85%;
+
+    height: 82%;
+
+}
+
+/* Ceramics Glass */
+
+#ceramics .frosted-glass {
+
+    top: 3.7%;
+
+    left: 3%;
+
+    width: 95%;
+
+    height: 88%;
+
+}
+
+/* Material Exploration Glass */
+
+#material-exploration .frosted-glass {
+
+    top: 4%;
+
+    left: 6%;
+
+    width: 90%;
+
+    height: 90%;
+
+}
+
+/* Film and Photography Glass */
+
+#film-photography .frosted-glass {
+
+    top: 13%;
+
+    left: 2.5%;
+
+    width: 85%;
+
+    height: 82.5%;
+
+}
+
+/* Garment Design Glass */
+
+#garment-design .frosted-glass {
+
+    top: 11.8%;
+
+    left: 7%;
+
+    width: 89%;
+
+    height: 83%;
+
+}
+
+/* Music and Audio Glass */
+
+#music-audio .frosted-glass {
+
+    top: 12.5%;
+
+    left: 13%;
+
+    width: 83%;
+
+    height: 82%;
+
+}
+
+/* Cyanotype Glass */
+
+#cyanotype .frosted-glass {
+
+    top: 18%;
+
+    left: 2.4%;
+
+    width: 90%;
+
+    height: 77.5%;
+
+}
+
+/* Sculpture Glass */
+
+#sculpture .frosted-glass {
+
+    top: 16%;
+
+    left: 8%;
+
+    width: 89%;
+
+    height: 79%;
+
+}
+
+/* Lighting Design Glass */
+
+#lighting-design .frosted-glass {
+
+    top: 22%;
+
+    left: 3%;
+
+    width: 93%;
+
+    height: 73%;
+
+}
+.cabinet-title {
+
+    position: absolute;
+
+    top: 50%;
+
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+  color: white;
+
+    opacity: 0;
+
+    pointer-events: none;
+
+    transition: opacity 250ms ease-out;
+
+    font-family: 'Michroma', sans-serif;
+
+    font-size: clamp(9px, .95vw, 18px);
+
+    font-weight: 400;
+
+    letter-spacing: 0.08em;
+    line-height: 1.4;
+
+    width: 85%;
+
+    text-align: center;
+
+    opacity: 1;
+
+    pointer-events: none;
+
+}
+/* Title placements */
+#knitting .cabinet-title {
+
+    left: 45.5%;
+
+    top: 54.5%;
+
+    font-size: 0.85vw;
+
+}
+#ceramics .cabinet-title {
+
+    left: 48.5%;
+
+    top: 49.5%;
+
+    font-size: 0.85vw;
+
+}
+#material-exploration .cabinet-title {
+
+
+    left: 51%;
+
+    top: 49.5%;
+
+    font-size: 0.85vw;
+
+}
+#music-audio .cabinet-title {
+
+
+    left: 54%;
+
+    top: 52%;
+
+    font-size: 0.85vw;
+
+}
+#sculpture .cabinet-title {
+
+
+    left: 53%;
+
+    top: 53.5%;
+
+    font-size: 0.83vw;
+
+}
+#garment-design .cabinet-title {
+
+
+    left: 52.5%;
+
+    top: 52.5%;
+
+    font-size: 0.82vw;
+
+}
+#lighting-design .cabinet-title {
+
+
+    left: 49%;
+
+    top: 58%;
+
+    font-size: 0.82vw;
+
+}
+#woodworking .cabinet-title {
+
+
+    left: 50%;
+
+    top: 52%;
+
+    font-size: 0.85vw;
+
+}
+#cyanotype .cabinet-title {
+
+
+    left: 47%;
+
+    top: 54%;
+
+    font-size: 0.85vw;
+
+}
+#film-photography .cabinet-title {
+
+
+    left: 45%;
+
+    top: 54.5%;
+
+    font-size: 0.82vw;
+
+}
+/* Keyboard Interaction */
+
+.cabinet:focus-visible .frosted-glass,
+
+.cabinet:focus-visible .cabinet-title {
+
+    opacity: 1;
+
+}
+
+.cabinet:focus-visible {
+
+    outline: 2px solid white;
+
+    outline-offset: 4px;
+
+}
+/* Cabinet Transition */
+
+.frosted-glass,
+
+.cabinet-title {
+
+   opacity: 0;
+
+transition: opacity 250ms ease-out;
+
+}
+/* Cabinet Hover Interaction */
+
+.cabinet:hover .frosted-glass {
+
+    opacity: 1;
+
+}
+
+.cabinet:hover .cabinet-title {
+
+    opacity: 1;
+
+}
+
+/* ============================ */
+
+/* EXPANDED PROJECT VIEW        */
+
+/* ============================ */
+
+.expanded-view {
+
+    position: relative;
+
+    width: 100%;
+
+    aspect-ratio: 1672 / 941;
+
+}
+
+.expanded-background {
+
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+}
+
+.expanded-cabinet {
+
+    position: absolute;
+
+    left: 17.67%;
+
+    top: 13.46%;
+
+    width: 64.65%;
+
+    z-index: 2;
+
+}
+
+.twinkle-state-one,
+
+.twinkle-state-two {
+
+    display: block;
+
+    width: 100%;
+
+    height: auto;
+
+}
+
+
+
+
+.twinkle-state-two {
+    position: absolute;
+
+    top: 0;
+
+    left: 0;
+
+    opacity: 0;
+    animation: twinkle 2s linear infinite;
+}
+
+@keyframes twinkle {
+    0%, 35% {
+        opacity: 0;
+    }
+
+    45%, 85% {
+        opacity: 1;
+    }
+
+    95%, 100% {
+        opacity: 0;
+    }
+}
+
+/* Back Navigation */
+
+.back-navigation {
+
+    position: absolute;
+
+    top: 5%;
+
+    left: 4%;
+
+    z-index: 10;
+
+    color: white;
+
+    font-family: var(--font-heading, Michroma, sans-serif);
+
+    font-size: 0.9vw;
+
+    font-weight: 400;
+
+    letter-spacing: 0.1em;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition: opacity 150ms linear;
+
+}
+
+.back-navigation:visited {
+
+    color: white;
+
+}
+
+.back-navigation:hover {
+
+    opacity: 0.5;
+
+}
+
+.back-navigation:focus-visible {
+
+    outline: 2px solid white;
+
+    outline-offset: 6px;
+
+}
+/* ============================ */
+/* PROJECT INFORMATION PANEL    */
+/* ============================ */
+
+.project-info {
+    position: absolute;
+padding: 1.5% 3.2%;
+    top: 77%;
+    left: 3.5%;
+    width: 93%;
+
+    z-index: 5;
+    box-sizing: border-box;
+
+   display: grid;
+grid-template-columns: 18% 35% 25% 22%;
+align-items: stretch;
+
+padding: 1.2% 3.2%;
+
+    background: rgba(255, 255, 255, 0.015);
+
+backdrop-filter: blur(20px);
+-webkit-backdrop-filter: blur(20px);
+
+border: 1px solid rgba(255, 255, 255, 0.5);
+border-radius: 12px;
+
+    color: #e5e1dd;
+    font-family: var(--font-heading, Arial, sans-serif);
+    font-size: clamp(10px, 0.95vw, 16px);
+    font-weight: 400;
+}
+/* Information Columns */
+
+.info-title,
+.info-details,
+.info-description,
+.info-notes {
+     font-family: var(--font-heading, Michroma, sans-serif);
+    box-sizing: border-box;
+    min-width: 0;
+    padding: 0 6%;
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+}
+
+.info-title,
+.info-details,
+.info-description {
+    position: relative;
+    border-right: none;
+    letter-spacing: 0.08em;
+    line-height: 1.3;
+}
+.info-title::after,
+
+.info-details::after,
+
+.info-description::after {
+
+    content: "";
+
+    position: absolute;
+
+    right: 0;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    height: 75%;
+
+    width: 1px;
+
+    background: rgba(255, 255, 255, 0.35);
+
+}
+.info-title {
+     font-family: var(--font-heading, Michroma, sans-serif);
+    padding-left: 0;
+}
+
+.info-notes {
+     font-family: var(--font-heading, Michroma, sans-serif);
+    padding-right: 0;
+}
+/* Project Title */
+
+.info-title h1 {
+     font-family: var(--font-heading, Michroma, sans-serif);
+    font-size: clamp(16px, 1.65vw, 28px);
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    line-height: 1.3;
+
+    margin: 0 0 6px 0;
+}
+
+.info-title p {
+     font-family: var(--font-heading, Michroma, sans-serif);
+    font-size: 0.95vw;
+    letter-spacing: 0.08em;
+
+    margin: 0;
+}
+.info-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8vw;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+  align-items: stretch;
+    width: 100%;
+    gap: 15px;
+}
+
+.detail-row span:last-child {
+    text-align: right;
+    font-size: 0.85vw;
+}
+
+.info-description h2 {
+    font-size: 1vw;
+    font-weight: 400;
+    margin: 0 0 6px 0;
+}
+
+.info-description p {
+    margin: 0;
+    font-size: 0.85vw;
+    line-height: 1.35;
+}
+.info-notes label {
+    display: block;
+    margin-bottom: 10px;
+    letter-spacing: 0.08em;
+}
+
+.note-field {
+    display: flex;
+    align-items: center;
+
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 8px;
+
+   padding: 5px 12px;
+}
+.note-field input {
+    background: transparent;
+    border: none;
+    outline: none;
+
+    width: 100%;
+    min-width: 0;
+
+    color: white;
+    font-family: inherit;
+    font-size: 0.85vw;
+}
+
+.note-field input::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+.note-field button {
+    background: transparent;
+    border: none;
+
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.note-field button:hover {
+    color: white;
+}
+
+.note-field:focus-within {
+    border-color: white;
+}
