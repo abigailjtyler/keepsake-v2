@@ -9,7 +9,7 @@ Project Links
 * Live Website: https://abigailjtyler.github.io/keepsake-v2/
 * Figma Design File: https://www.figma.com/design/5GjV3WQmNyPeco9Ckv3HZC/Keepsake-Final-Project-2?node-id=0-1&p=f&t=OgwwJC35l7ADGkwi-0
 * Figma Prototype: https://www.figma.com/design/5GjV3WQmNyPeco9Ckv3HZC/Keepsake-Final-Project-2?node-id=0-1&p=f&t=OgwwJC35l7ADGkwi-0
-* Cover Story Canvas:
+* Cover Story Canvas: https://www.figma.com/board/bxCoMAE0AF6iwhQvMLQXDT/Project-2-x-Sprint-1?t=u2veeZ40yZ6BV0pI-0
   
 Interactions
 
